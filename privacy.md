@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Drift Guys privacy policy
 
-*Last updated: 24 November 2026* · See also the [terms of service](../terms/)
+*Last updated: 16 December 2026* · See also the [terms of service](../terms/)
 
 Drift Guys is a racing game for Android. In this policy, "we" and "us" mean the developer of Drift Guys. This page explains what
 the game collects, why, who else gets it, how long it is kept, and how you can delete it.
@@ -24,6 +24,7 @@ Questions? Email **driftguys.support@gmail.com**.
 - Your races: times, rank points and race recordings (how your car moved during a race). They are used for
   leaderboards, ghosts and cheat checks.
 - Friends, friend requests, challenges, mail, battle pass and achievement progress.
+- Your game settings (buttons, camera, sound, language).
 - If you report another player's name: which name you reported and when.
 
 **In online rooms**

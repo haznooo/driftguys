@@ -30,6 +30,7 @@ address, so nobody else can delete your account.
 - Your race times, ghosts and race recordings, and your rank
 - Your battle pass, achievements and mail
 - Your friends, friend requests and challenges
+- Your game settings (buttons, camera, sound, language)
 - Your sign-in records (IP addresses and technical information)
 - Name reports you sent, and reports about your name
 - Chat reports you sent, and reports about your chat messages
